@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dawn News Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header class="top-bar">
+    <nav>
+      <ul>
+        <li><a href="#">EPAPER</a></li>
+        <li><a href="#">LIVE TV</a></li>
+        <li><a href="#">DAWNNEWS URDU</a></li>
+        <li><a href="#">IMAGES</a></li>
+        <li><a href="#">HERALD</a></li>
+        <li><a href="#">AURORA</a></li>
+        <li><a href="#">CAREERS</a></li>
+        <li><a href="#">OBITUARIES</a></li>
+    </ul>
+</nav>
+<div class="menu-toggle" onclick="toggleMenu()">☰</div> <!-- Hamburger Button -->
+  </header>
+
+  <!-- Logo Section -->
+  <div class="logo">
+    <h1>DAWN</h1>
+    <p>E-PAPER | SEPTEMBER 04, 2025</p>
+  </div>
+
+  <!-- Navigation Bar -->
+<nav class="main-nav">
+  <ul id="navLinks">
+    <li><a href="#">HOME</a></li>
+    <li><a href="#">LATEST</a></li>
+    <li><a href="#">GAZA SIEGE</a></li>
+    <li><a href="#">PAKISTAN</a></li>
+    <li><a href="#">OPINION</a></li>
+    <li><a href="#">BUSINESS</a></li>
+    <li><a href="#">WORLD</a></li>
+    <li><a href="#">SPORT</a></li>
+    <li><a href="#">TECH</a></li>
+    <li><a href="#">VIDEOS</a></li>
+    <li><a href="#">POPULAR</a></li>
+  </ul>
+</nav>
+
+  <!-- Banner Section -->
+  <section class="banner">
+    <img src="hero.png" alt="Breathing Clean Air is Our Right">
+  </section>
+
+  <!-- Content Section -->
+  <main class="content">
+    <!-- Left News -->
+    <section class="main-news">
+      <h2>PM Shehbaz, Chinese premier reaffirm working on CPEC 2.0 in 'most produductive' meeting</h2>
+      <img src="img1.webp" alt="Shehbaz Meeting">
+      <p class="main-para">
+        Pacts signed in science and technology, media, agriculture; over 300 Pakistani and 500 Chinese companies attend B2B conference.
+        <br>
+        <span class="gray-text">Updated 14 minutes ago</span>
+        <br>
+        <br>
+        <span class="gray-text">Related</span>
+        <br>
+        <p class="related-news">
+        PM Shehbaz raises Indus Waters Treaty issue at SCO, calls for dialogue on all outstanding disputes
+        At SCO, PM Shehbaz stresses alignment with Xi’s vision
+        PM Shehbaz, President Putin share desire to bolster Pak-Russia bilateral cooperation
+        </p>
+      </p>
+    </section>
+
+    <!-- center Sidebar -->
+    <div class="sidebar">
+        <span>Must Read Stories</span>
+      <div class="sidebar-item">
+        <img src="./img2.webp" alt="gif">
+        <p>Pakistan is flooded again. Should we really give a dam?</p>
+    </div>
+    <div class="sidebar-item">
+        <img src="./img3.webp" alt="gif">
+        <p>Analysis: China’s Xi at centre of world stage after days of high-level hobnobbing</p>
+    </div>
+    <div class="sidebar-item">
+        <img src="./img4.webp" alt="gif">
+        <p>Australia excited as teen sprinter Gout makes world championships debut</p>
+    </div>
+    </div>
+    
+    <!-- Center Sidbar -->
+     <div class="center-sidbar">
+      <div class="center-sidebar-item">
+          <p>Mariyam Nafees is uncomfortable with people leaving their kids with male nannies</p>
+        <img src="./img5.webp" alt="gif">
+     </div>
+     <div class="center-sidebar-item">
+          <p>Sania Saeed says most Pakistanis aren’t ready to be parents due to lack of mental health awareness</p>
+        <img src="./img6.webp" alt="gif">
+     </div>
+     <div class="center-sidebar-item">
+          <p>‘A standing ovation won’t bring Hind back’ — X reacts to The Voice of Hind Rajab being hailed in Venice</p>
+        <img src="./img7.webp" alt="gif">
+     </div>
+     <div class="center-sidebar-item">
+         <p>Ali Gul Pir and Nadia Hussain call out victim blaming after Samiya Hijab’s alleged kidnapping attempt</p>
+         <img src="./img8.webp" alt="gif">
+        </div>
+        <div class="center-sidebar-item">
+         <p>Why breaching is ‘not an option’ for Sindh</p>
+         <img src="./img9.webp" alt="gif">
+        </div>
+        <div class="center-sidebar-item">
+         <p>Editorial: Climate change issues cannot be resolved by stopping river flows through dams</p>
+         <img src="./img10.webp" alt="gif">
+        </div>
+        <div class="center-sidebar-item">
+         <p>The state is trying to extract more revenues, dollars from an economy not able to supply those</p>
+         <img src="./img11.webp" alt="gif">
+        </div>
+        <div class="center-sidebar-item">
+         <p>National AI policy does not take into account the dynamic nature of AI and technology</p>
+        <img src="./img12.webp" alt="gif">
+     </div>
+     </div>
+<!-- Right Sidbar -->
+  <div class="right-sidbar" >
+    <div class="add-box" id="sidebar">
+      <button class="close-btn" onclick="hideSidebar()">×</button>
+      <h3 class="explore-headding">Explore Top Career Opportunities in Pakistan</h3>
+      <p>Careers in Pakistan</p>
+      <img src="images.jpg" alt="">
+    </div>
+    <ol>
+        <li><h1>Khaleeq Kiani</h1></li>
+        <li><h2>Imran abol</h2></li>
+        <li><h3>Amin Ahmed</h3></li>
+        <li><h4>Syed Irfan Raza</h4></li>
+        <li><h5>Imtiaz Ali</h5></li>
+    </ol>
+  </div>
+
+  </main>
+  <div class="popup-overlay" id="popupAd">
+    <div class="popup-ad" id="popupBox">
+      <button class="close-btn" onclick="closeAd()">×</button>
+      <h3>Sponsored Ad</h3>
+      <p>Explore Top Career Opportunities in Pakistan</p>
+      <img src="images.jpg" alt="Ad Banner">
+    </div>
+  </div>
+
+  <!-- footer -->
+   <!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Left Section -->
+    <div class="footer-about">
+      <h3>About Us</h3>
+      <p>
+        Dawn is Pakistan's oldest and most widely read English-language newspaper, 
+        <br>
+        providing comprehensive news coverage and in-depth analysis on national and international affairs.
+      </p>
+    </div>
+
+    <!-- Middle Section -->
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Latest</a></li>
+        <li><a href="#">Business</a></li>
+        <li><a href="#">World</a></li>
+        <li><a href="#">Tech</a></li>
+      </ul>
+    </div>
+
+    <!-- Right Section -->
+    <div class="footer-contact">
+      <h3>Contact</h3>
+      <p>Email: shaikhsamra855@gmail.com</p>
+      <p>Phone: +92 316 8596692</p>
+      <div class="social-icons">
+        <a href="#">🌐</a>
+        <a href="#">📘</a>
+        <a href="#">🐦</a>
+        <a href="#">▶️</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Your Website. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
