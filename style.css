@@ -39,7 +39,7 @@ body {
 .top-bar a:hover {
   color: red;
   transform: scale(1.1);
-  transition: zoomIn 0.3s ease-in-out;
+  transition:0.3s ease-in-out;
   
 }
 
@@ -295,6 +295,23 @@ body {
     transition: 0.3s ease-in-out;
     /* box-shadow: 2px 2px 8px rgba(0,0,0,0.1); */
 }
+
+/* read more button */
+.read-more-btn {
+  background: none;
+  border: none;
+  color: #0073e6;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.read-more-btn:hover {
+  text-decoration: underline;
+}
+
+
+
 
 /* footer */
 /* Footer */

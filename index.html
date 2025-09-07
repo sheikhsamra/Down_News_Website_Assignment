@@ -59,20 +59,29 @@
     <section class="main-news">
       <h2>PM Shehbaz, Chinese premier reaffirm working on CPEC 2.0 in 'most produductive' meeting</h2>
       <img src="img1.webp" alt="Shehbaz Meeting">
-      <p class="main-para">
-        Pacts signed in science and technology, media, agriculture; over 300 Pakistani and 500 Chinese companies attend B2B conference.
-        <br>
-        <span class="gray-text">Updated 14 minutes ago</span>
-        <br>
-        <br>
-        <span class="gray-text">Related</span>
-        <br>
-        <p class="related-news">
-        PM Shehbaz raises Indus Waters Treaty issue at SCO, calls for dialogue on all outstanding disputes
-        At SCO, PM Shehbaz stresses alignment with Xi’s vision
-        PM Shehbaz, President Putin share desire to bolster Pak-Russia bilateral cooperation
-        </p>
-      </p>
+ <p class="main-para">
+  Pacts signed in science and technology, media, agriculture; over 300 Pakistani and 500 Chinese companies attend B2B conference.
+  <br>
+  <span class="gray-text">
+    Updated 14 minutes ago
+  </span>
+  <br><br>
+
+  <!-- Short text visible -->
+  <span class="related-news">
+    PM Shehbaz raises Indus Waters Treaty issue at SCO, calls for dialogue on all outstanding disputes
+  </span>
+
+  <!-- Hidden extra text -->
+  <span class="related-news more-text" style="display: none;">
+    At SCO, PM Shehbaz stresses alignment with Xi’s vision <br>
+    PM Shehbaz, President Putin share desire to bolster Pak-Russia bilateral cooperation
+  </span>
+
+  <!-- Toggle Button -->
+  <button class="read-more-btn" onclick="toggleReadMore(this)">Read More</button>
+</p>
+
     </section>
 
     <!-- center Sidebar -->
